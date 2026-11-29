@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "DSH image annotator",
+    "description": "Edit images before sending them from the composer. After adding an image to a draft, click the pencil button in the composer toolbar to draw with a pen or highlighter, add rectangles, ellipses, arrows, and text, then save the annotations back into the draft image. This edits current draft images only; animated GIFs become still PNGs, and large images are scaled down to keep editing responsive."
+  }
+}

@@ -1,0 +1,3 @@
+- insert:
+    - id: dsh-image-annotator
+      name: '@local/dsh-image-annotator'

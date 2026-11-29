@@ -1,0 +1,25 @@
+# macOS
+.DS_Store
+
+# Editors
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Dependencies and build output
+node_modules/
+dist/*
+coverage/
+*.tgz
+*.zip
+!dist/dsh-image-annotator-1.1.0.zip
+
+# Logs and local configuration
+*.log
+.env
+.env.*
+!.env.example
+
+# Local DSH project memory
+.dsh-project-memory/
