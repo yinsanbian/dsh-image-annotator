@@ -6,6 +6,16 @@ Annotate images inside the DeepSeek Harness composer before sending them, simila
 
 After adding an image to a draft, click **Edit image** in the composer toolbar. The editor supports freehand pen and highlighter strokes, rectangles, ellipses, arrows, and text, so you can quickly circle the important part of a screenshot or photo.
 
+## Screenshots
+
+![Annotation editor with a rectangle drawn over the image](docs/screenshots/editor.png)
+
+The annotation editor: pen, highlighter, rectangle, ellipse, arrow, and text tools, seven colors, and adjustable stroke width.
+
+![Edit image button in the composer toolbar](docs/screenshots/composer.png)
+
+After adding an image to the draft, click **Edit image** in the composer toolbar.
+
 ## Features
 
 - Freehand pen and translucent highlighter
